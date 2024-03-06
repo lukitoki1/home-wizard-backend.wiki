@@ -13,3 +13,4 @@
 # Tooling
 
 * Poetry
+* Local Docker env
