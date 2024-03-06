@@ -2,6 +2,7 @@
 
 * Event sourcing
 * CQRS
+* RESTful API
 * DDD
 * BDD
 * TDD
