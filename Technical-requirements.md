@@ -3,7 +3,8 @@
 * Event sourcing
 * CQRS
 * DDD
-
+* BDD
+* TDD
 
 # Technology
 
