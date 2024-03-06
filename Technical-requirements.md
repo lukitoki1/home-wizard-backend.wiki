@@ -10,6 +10,8 @@
 
 * Django
 * PostgreSQL
+* pytest
+* Cucumber
 
 # Tooling
 
