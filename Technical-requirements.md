@@ -1,4 +1,4 @@
-# Conceptions
+# Concepts
 
 * Event sourcing
 * CQRS
