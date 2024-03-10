@@ -1,11 +1,19 @@
 # Concepts
 
-* Event sourcing
-* CQRS
-* RESTful API
+* REST in API Gateway
+* Microservices
+* gRPC?
 * DDD
 * BDD
 * TDD
+
+* Optimistic locking
+* Thorough audit logging
+
+As a system grows:
+
+* Event sourcing
+* CQRS
 
 # Technology
 
