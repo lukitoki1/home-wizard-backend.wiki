@@ -9,6 +9,7 @@
 
 * Optimistic locking
 * Thorough audit logging
+* Swagger used as contract between FE and BE
 
 As a system grows:
 
